@@ -378,10 +378,10 @@ begin
     Exit;
 
   DownloadPage.Clear;
-  DownloadPage.Add(DownloadBase + FileDll, '', FileDll);
-  DownloadPage.Add(DownloadBase + FileEnUs, '', FileEnUs);
-  DownloadPage.Add(DownloadBase + FileFrFr, '', FileFrFr);
-  DownloadPage.Add(DownloadBase + FileVersion, '', FileVersion);
+  DownloadPage.Add(DownloadBase + FileDll, FileDll, '');
+  DownloadPage.Add(DownloadBase + FileEnUs, FileEnUs, '');
+  DownloadPage.Add(DownloadBase + FileFrFr, FileFrFr, '');
+  DownloadPage.Add(DownloadBase + FileVersion, FileVersion, '');
 
   if not WizardSilent then
     DownloadPage.Show;
